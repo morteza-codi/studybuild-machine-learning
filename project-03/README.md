@@ -368,21 +368,6 @@ Trained with **Adagrad · lr = 0.06 · 28 epochs** on three fresh seeds. The fir
 
 Main figures: `experiments/optimizer_comparison.png`, `experiments/learning_rate_sensitivity.png`, `experiments/epoch_study.png`, `final_training_curves.png`, `final_generalization_gap.png`, `final_confusion_matrix.png`, `final_per_class_metrics.png`, `final_misclassified.png`, `experiments/baseline_vs_final_f1_per_class.png`.
 
-<p align="center">
-  <img src="results/figures/experiments/optimizer_comparison.png" alt="Optimizer comparison" width="90%"><br>
-  <em>Stage 1 — validation curves at each optimizer's best learning rate and the resulting scores.</em>
-</p>
-
-<p align="center">
-  <img src="results/figures/final_training_curves.png" alt="Final training curves" width="75%"><br>
-  <em>Final model — training and validation curves of the three seeds (thin) and their mean (thick).</em>
-</p>
-
-<p align="center">
-  <img src="results/figures/final_confusion_matrix.png" alt="Final confusion matrix" width="55%"><br>
-  <em>Final model — row-normalised validation confusion matrix.</em>
-</p>
-
 ### 11. Limitations & Notes
 - All Phase 2 scores are **validation** scores; settings were tuned on them, so they are slightly optimistic. The test split has not been used.
 - Stage 1 uses one seed (a wide, cheap scan); noise is measured properly in Stage 2 with two seeds. The reference default run also uses a single seed.
