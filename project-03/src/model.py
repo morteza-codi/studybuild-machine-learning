@@ -83,5 +83,5 @@ def Create_Model(optimizer_name="Adam", learning_rate=0.001, **optimizer_kwargs)
     return model, lossfun, optimizer
 
 
-if __name__ == "__main__":
+if name == "main":
     Create_Model("Adam")[0].summary()
